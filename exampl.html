@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Example lead row | Creova</title>
+  <meta name="description" content="A fictional example showing how to research and fill each column in Creova's private lead tracker.">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1c2824;
+      --muted: #64716a;
+      --paper: #f5f6f2;
+      --surface: #fff;
+      --line: #dce2da;
+      --accent: #b9e36a;
+      --soft: #eef1eb;
+      --warn: #f6f1e4;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.6 "Segoe UI", Arial, sans-serif; }
+    a { color: #355b25; text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid #47771e; outline-offset: 3px; }
+    main { width: min(100% - 36px, 1000px); margin: 0 auto; padding: 38px 0 64px; }
+    .back { display: inline-block; margin-bottom: 24px; font-weight: 700; }
+    .eyebrow { margin: 0 0 8px; color: #53644f; font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { max-width: 760px; margin: 0; font-size: clamp(32px, 5vw, 52px); line-height: 1.08; letter-spacing: -.04em; }
+    .intro { max-width: 740px; margin: 15px 0 24px; color: var(--muted); font-size: 17px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+    .button { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; padding: 9px 14px; border: 1px solid var(--ink); border-radius: 9px; background: var(--ink); color: #fff; font-weight: 700; text-decoration: none; }
+    .button:hover { background: #34443d; }
+    .button.secondary { background: #fff; color: var(--ink); }
+    .notice { margin: 0 0 18px; padding: 14px 16px; border: 1px solid #e8dfc7; border-radius: 10px; background: var(--warn); color: #554a32; }
+    .notice strong { color: #302a1d; }
+    .panel { margin-top: 16px; padding: 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+    h2 { margin: 0 0 8px; font-size: 24px; line-height: 1.25; }
+    h3 { margin: 0; font-size: 15px; line-height: 1.35; }
+    .panel > p { margin: 0 0 15px; color: var(--muted); }
+    .sample-label { display: inline-flex; margin-bottom: 12px; padding: 4px 8px; border-radius: 6px; background: var(--accent); color: var(--ink); font-size: 11px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+    .row-group { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .sample-cell { min-width: 0; padding: 12px; border: 1px solid var(--line); border-radius: 9px; background: #fbfcfa; }
+    .sample-cell b { display: block; margin-bottom: 3px; color: var(--muted); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+    .sample-cell span { overflow-wrap: anywhere; font-weight: 650; }
+    .field-list { margin-top: 16px; border-top: 1px solid var(--line); }
+    .field-row { display: grid; grid-template-columns: 38px minmax(170px, .7fr) minmax(0, 1.3fr); gap: 12px; align-items: start; padding: 12px 0; border-bottom: 1px solid var(--line); }
+    .col-id { display: inline-grid; width: 30px; height: 30px; place-items: center; border-radius: 7px; background: var(--soft); font-weight: 800; }
+    .field-name { margin: 0 0 4px; font-size: 14px; }
+    .field-example { color: #355b25; font-size: 13px; font-weight: 700; overflow-wrap: anywhere; }
+    .field-help { margin: 0; color: var(--muted); font-size: 13px; }
+    .score-key { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+    .score-key div { padding: 12px; border-radius: 9px; background: var(--soft); }
+    .score-key b { display: block; margin-bottom: 3px; }
+    .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 14px 0 0; padding: 0; list-style: none; counter-reset: step; }
+    .steps li { padding: 14px; border: 1px solid var(--line); border-radius: 10px; background: #fbfcfa; counter-increment: step; }
+    .steps li::before { content: "0" counter(step); display: block; margin-bottom: 6px; color: #53644f; font-size: 12px; font-weight: 800; }
+    .footer-note { margin: 20px 0 0; color: var(--muted); font-size: 13px; }
+    @media (max-width: 640px) {
+      main { width: min(100% - 28px, 560px); padding-top: 24px; }
+      .panel { padding: 17px; }
+      .row-group, .score-key, .steps { grid-template-columns: 1fr; }
+      .field-row { grid-template-columns: 34px minmax(0, 1fr); gap: 8px 10px; }
+      .field-help { grid-column: 2; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="index.html">← Back to the dashboard</a>
+    <header>
+      <p class="eyebrow">Private tracker walkthrough</p>
+      <h1>How to fill one lead row</h1>
+      <p class="intro">Use this example to research a business, score it consistently, and record outreach. Search first; contact the business only when you have a relevant reason to reach out.</p>
+      <div class="actions">
+        <a class="button" href="https://docs.google.com/spreadsheets/d/1NtfBNXHCDUsNH-VvLE2YgQgMMiUwxodxpLGIcYTWybE/edit?gid=1759472389#gid=1759472389" target="_blank" rel="noopener noreferrer">Open private tracker ↗</a>
+        <a class="button secondary" href="https://www.google.com/maps/search/interior+design+firms+Houston+TX/" target="_blank" rel="noopener noreferrer">Search Google Maps ↗</a>
+      </div>
+    </header>
+
+    <p class="notice"><strong>Fictional example only.</strong> “Example Fit-Out Studio” and all sample observations below are invented to demonstrate the process. Do not add this sample to your lead list or contact a made-up business. Enter only facts you verify for a real company.</p>
+
+    <section class="panel" aria-labelledby="sample-title">
+      <span class="sample-label">One illustrative row</span>
+      <h2 id="sample-title">Example Fit-Out Studio (fictional)</h2>
+      <p>This sample shows a lead after one first message. In a real row, replace every sample detail with evidence from that business. Leave fields blank until the event happens or the fact is verified.</p>
+      <div class="row-group">
+        <div class="sample-cell"><b>Business and sector</b><span>Example Fit-Out Studio · Interior Design / Fit-Out</span></div>
+        <div class="sample-cell"><b>Website and contact</b><span>fictional.example · website form (placeholder only)</span></div>
+        <div class="sample-cell"><b>Verified opportunity</b><span>Fictional observation: the mobile service page has no clear project-gallery link.</span></div>
+        <div class="sample-cell"><b>Score</b><span>Activity 1 + Fit 2 + Opportunity 2 + Capacity 1 + Access 1 = 7/10</span></div>
+        <div class="sample-cell"><b>Outreach</b><span>First contact: 2026-12-03 · message version V1 · follow-ups sent: 0</span></div>
+        <div class="sample-cell"><b>Automatic follow-up</b><span>For this sample, the sheet schedules Dec 8, 2026; never type over the formula.</span></div>
+        <div class="sample-cell"><b>Pipeline and delivery</b><span>Choose the contacted and actual delivery statuses from the sheet dropdowns.</span></div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="find-title">
+      <h2 id="find-title">Where to find trustworthy information</h2>
+      <ul>
+        <li><strong>Google Search and Maps:</strong> discover Houston businesses, confirm the business is active, and open its official website. A map listing is a starting point, not proof of every detail.</li>
+        <li><strong>Official website:</strong> use Services, Projects/Portfolio, About/Team, and Contact pages for services, work examples, roles, and the published business contact route.</li>
+        <li><strong>Recent activity:</strong> check dated projects, recent business updates, or recent reviews. Do not score activity from an undated page alone.</li>
+        <li><strong>LinkedIn:</strong> use the company page or a publicly listed decision-maker role to verify a professional contact route. Leave the contact name blank if you cannot verify it.</li>
+        <li><strong>Calling is optional:</strong> you do not need to call to complete research. If you later call, use only a business number published by the company, identify yourself, be brief, and record the call as an outreach attempt—not as proof of budget or website quality.</li>
+      </ul>
+      <p>Do not guess email addresses, infer personal details, scrape contact lists, or invent a website problem. Save the source page and date in private Notes if you may need to verify the fact later.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="columns-title">
+      <h2 id="columns-title">What to enter in each column</h2>
+      <p>Column letters match the published sheet. Enter prospect details in the <strong>Private Lead Tracker</strong>. Dropdown fields should use the options already in the sheet.</p>
+
+      <h3>Identify and qualify the business</h3>
+      <div class="field-list">
+        <div class="field-row"><span class="col-id">A</span><div><h3 class="field-name">Lead ID</h3><span class="field-example">Auto: C-001</span></div><p class="field-help">Generated by the sheet after you enter a business name. Do not type over the formula.</p></div>
+        <div class="field-row"><span class="col-id">B</span><div><h3 class="field-name">Business Name</h3><span class="field-example">Example Fit-Out Studio (fictional)</span></div><p class="field-help">Copy the business's name from its official website or verified Google Business Profile.</p></div>
+        <div class="field-row"><span class="col-id">C</span><div><h3 class="field-name">Sector</h3><span class="field-example">Interior Design / Fit-Out</span></div><p class="field-help">Choose the closest dropdown option based on the services described on the official site.</p></div>
+        <div class="field-row"><span class="col-id">D</span><div><h3 class="field-name">Website</h3><span class="field-example">fictional.example (placeholder)</span></div><p class="field-help">Use the company's official domain, not a directory or search-results link. Verify it opens and belongs to that business.</p></div>
+        <div class="field-row"><span class="col-id">E</span><div><h3 class="field-name">Contact Name</h3><span class="field-example">Leave blank until verified</span></div><p class="field-help">Use an official Team/About page or a public professional profile. A named contact is optional; do not guess.</p></div>
+        <div class="field-row"><span class="col-id">F</span><div><h3 class="field-name">Contact Role</h3><span class="field-example">Owner / principal (only if listed)</span></div><p class="field-help">Copy the person's published role from the company website or professional profile. Do not assume the owner from a name.</p></div>
+        <div class="field-row"><span class="col-id">G</span><div><h3 class="field-name">Contact Channel</h3><span class="field-example">Website form</span></div><p class="field-help">Choose how you will contact the business: a published business email, official website form, or professional LinkedIn channel.</p></div>
+        <div class="field-row"><span class="col-id">H</span><div><h3 class="field-name">Business Contact Route</h3><span class="field-example">Official contact-page URL (placeholder)</span></div><p class="field-help">Paste the exact public business route you verified. Never construct or guess an email address.</p></div>
+        <div class="field-row"><span class="col-id">I</span><div><h3 class="field-name">Verified Website Opportunity</h3><span class="field-example">Fictional: mobile service page has no clear gallery link.</span></div><p class="field-help">Inspect the home, service, project, and contact pages on a phone-sized screen. Note one specific, fixable issue and where you saw it—not “the site is bad.”</p></div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="score-title">
+      <h2 id="score-title">Score using evidence, not instinct</h2>
+      <p>The five inputs total 10 points. The fictional row scores 7; that only means “review this lead,” not “contact automatically.”</p>
+      <div class="score-key">
+        <div><b>J · Activity (0–2)</b>0 = no current proof; 1 = some recent activity; 2 = clear current projects or recent updates. Check dated projects and recent business updates.</div>
+        <div><b>K · Sector Fit (0–2)</b>0 = weak fit; 1 = partial fit; 2 = strong fit. Ask whether trust, project photos, or service details matter to this sector's buyers.</div>
+        <div><b>L · Website Opportunity (0–3)</b>0 = no clear issue; 1 = minor; 2 = meaningful; 3 = major barrier such as a broken mobile layout or unclear way to request service.</div>
+        <div><b>M · Payment Capacity (0–2)</b>0 = no positive public signals; 1 = some signals; 2 = credible signs of a team, valuable projects, or ongoing work. This is only a rough hypothesis—never claim to know revenue.</div>
+        <div><b>N · Accessibility (0–1)</b>0 = no suitable route found; 1 = a public business email, form, or appropriate professional contact is available.</div>
+        <div><b>O · Total Score</b>Auto-sums J:N. Do not type in this formula column.</div>
+        <div><b>P · Priority</b>Auto-labels the score. A 7+ score is an initial review threshold, not a guarantee of fit or payment.</div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="outreach-title">
+      <h2 id="outreach-title">Track contact only when it happens</h2>
+      <div class="field-list">
+        <div class="field-row"><span class="col-id">Q</span><div><h3 class="field-name">Pipeline Status</h3><span class="field-example">Choose the contacted/first-contact stage</span></div><p class="field-help">Before outreach, choose the new/not-contacted option. After contact, use the closest matching stage in the dropdown; never mark a meeting or reply before it happens.</p></div>
+        <div class="field-row"><span class="col-id">R</span><div><h3 class="field-name">First Contact Date</h3><span class="field-example">2026-12-03 (sample only)</span></div><p class="field-help">Enter the actual date you first send a message or make a permitted business call. Leave blank before outreach.</p></div>
+        <div class="field-row"><span class="col-id">S</span><div><h3 class="field-name">Message Version</h3><span class="field-example">V1</span></div><p class="field-help">Use a short label for the message approach, such as V1 or V2, so you can compare tests. Do not paste the whole message here.</p></div>
+        <div class="field-row"><span class="col-id">T</span><div><h3 class="field-name">Delivery Status</h3><span class="field-example">Choose the accurate dropdown status</span></div><p class="field-help">Update after sending. Record a bounce or failure honestly; do not count a draft or failed send as delivered in weekly results.</p></div>
+        <div class="field-row"><span class="col-id">U</span><div><h3 class="field-name">Human Reply Type</h3><span class="field-example">Leave blank until a person replies</span></div><p class="field-help">Use the dropdown only for a real human response. Do not count automated acknowledgements or out-of-office messages as human replies.</p></div>
+        <div class="field-row"><span class="col-id">V</span><div><h3 class="field-name">Meeting Date</h3><span class="field-example">Leave blank until booked</span></div><p class="field-help">Enter the date once both sides agree to a meeting. A request or unanswered invitation is not a booked meeting.</p></div>
+        <div class="field-row"><span class="col-id">W</span><div><h3 class="field-name">Proposal Value (USD)</h3><span class="field-example">Leave blank until a proposal is sent</span></div><p class="field-help">Enter the amount in the actual proposal, in US dollars. Do not enter a rough guess or possible project value.</p></div>
+        <div class="field-row"><span class="col-id">X</span><div><h3 class="field-name">Last Contact Date</h3><span class="field-example">2026-12-03 (sample first message)</span></div><p class="field-help">Update to the date of your latest sent message or follow-up. This date helps schedule the next follow-up.</p></div>
+        <div class="field-row"><span class="col-id">Y</span><div><h3 class="field-name">Next Follow-up (auto)</h3><span class="field-example">Calculated by the sheet</span></div><p class="field-help">Do not type here. The formula schedules a workday follow-up from the last-contact date and follow-up count, and stops when appropriate.</p></div>
+        <div class="field-row"><span class="col-id">Z</span><div><h3 class="field-name">Follow-ups Sent</h3><span class="field-example">0 after first message</span></div><p class="field-help">Use 0 before a follow-up, 1 after the first reminder, and 2 after the final reminder. Stop the sequence when a person replies or opts out.</p></div>
+        <div class="field-row"><span class="col-id">AA</span><div><h3 class="field-name">Outcome / Loss Reason</h3><span class="field-example">Leave blank while active</span></div><p class="field-help">When the opportunity closes, note the actual outcome or reason, such as won, not a fit, or no response after the sequence.</p></div>
+        <div class="field-row"><span class="col-id">AB</span><div><h3 class="field-name">Notes</h3><span class="field-example">Fictional example: source page + verified observation.</span></div><p class="field-help">Keep concise facts, source pages, promised next steps, and useful objections. Store private notes only in the private tab.</p></div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="workflow-title">
+      <h2 id="workflow-title">A safe, simple research routine</h2>
+      <ol class="steps">
+        <li><strong>Find:</strong> search Google or Maps for one target sector and Houston. Open the business's official site.</li>
+        <li><strong>Verify:</strong> confirm its services, activity, a real website opportunity, and an appropriate public business contact route.</li>
+        <li><strong>Record:</strong> enter facts and score inputs in the private tab. Let the formula columns calculate.</li>
+      </ol>
+      <p class="footer-note">Use the published `Lead Tracker` tab only as a read-only view. Personal contact information and prospect notes belong in the authenticated private workbook. The example uses a reserved placeholder domain and is not a real lead.</p>
+    </section>
+  </main>
+</body>
+</html>

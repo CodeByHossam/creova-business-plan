@@ -11,6 +11,7 @@ This guide explains how to run the 30-day client-acquisition test, keep the lead
 1. Open [index.html](./index.html) in a browser. No installation or server is needed.
 2. Read the [execution plan](./Creova%20House%20%E2%80%94%20Quick%20Start%20notes.md) once, then use the dashboard checklist to work through it.
 3. Use **Edit private tracker** in the dashboard to open the editable workbook and select **Private Lead Tracker**. [View the published sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vTSNAuMHyUe6tmupEtjA9FyCD-6U9SBW0WRnHD88wHowoQVxAxbLC-LVMCwHYQIEUHbLCX6HD87Fohc/pubhtml?gid=0&single=true) only to inspect the public tab.
+4. Open [exampl.html](./exampl.html) for a fictional, column-by-column guide to researching and entering a lead.
 
 **Why two links?** The `pubhtml` link and embedded sheet are intentionally read-only. The edit button opens the original workbook in Google Sheets, where you must sign in to an account with edit permission. If Google shows “View only,” switch to the owner account or request editor access. The dashboard itself does not sync with Google Sheets.
 
@@ -109,5 +110,6 @@ If a result looks surprising, check that the tracker and weekly totals agree bef
 ## Project files
 
 - [Dashboard](./index.html) — daily checklist and weekly measurement.
+- [Filled-row example](./exampl.html) — fictional sample row and sources for each field.
 - [Execution plan](./Creova%20House%20%E2%80%94%20Quick%20Start%20notes.md) — detailed work steps and project-delivery checklist.
 - [Arabic project playbook](./Creova_House_Client_Acquisition_and_Project_Playbook_AR-3.docx) — supporting reference.
