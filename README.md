@@ -1,38 +1,111 @@
-# Creova Client Acquisition
+# Creova Client Acquisition — User Guide
 
-A lightweight operating kit for Creova's 30-day client-acquisition test for web and app services in Houston, Texas. It pairs a no-build HTML dashboard with an execution plan and a structured Google Sheets lead tracker.
+This guide explains how to run the 30-day client-acquisition test, keep the lead tracker current, and decide what to improve. The system is deliberately simple:
 
-## Start here
+- **Dashboard:** daily checklist, weekly results, conversion rates, and decisions.
+- **Google Sheet:** the record for each prospect and every contact attempt.
+- **Execution plan:** the detailed research, outreach, pricing, and delivery steps.
 
-1. Open [Creova House — Quick Start Dashboard.html](./Creova%20House%20%E2%80%94%20Quick%20Start%20Dashboard.html) in a browser.
-2. Follow the checklist from setup through the first outreach batch.
-3. Keep individual prospect research and contact details in a **private** tracker.
-4. Enter weekly aggregate results in the dashboard and save the review.
+## 1. Open the tools
 
-The dashboard works without a framework, server, or package installation. Checklist state and weekly reviews are stored in the current browser; they do not sync across devices.
+1. Open [Creova House — Quick Start Dashboard.html](./Creova%20House%20%E2%80%94%20Quick%20Start%20Dashboard.html) in a browser. No installation or server is needed.
+2. Read the [execution plan](./Creova%20House%20%E2%80%94%20Quick%20Start%20notes.md) once, then use the dashboard checklist to work through it.
+3. [Open the published lead sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vTSNAuMHyUe6tmupEtjA9FyCD-6U9SBW0WRnHD88wHowoQVxAxbLC-LVMCwHYQIEUHbLCX6HD87Fohc/pubhtml?gid=0&single=true) to view its structure. For editing, open the workbook while signed in to the Google account that owns it and select **Private Lead Tracker**.
 
-## Google Sheets tracker
+**Protect prospect information:** the published link is read-only and visible to anyone who has it. Do not enter names, emails, phone numbers, private notes, or other identifying details in the published `Lead Tracker` tab. Keep working prospect data in the private tab and limit workbook access to people who need it. The dashboard does not sync with Google Sheets.
 
-[Open the published Creova lead sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vTSNAuMHyUe6tmupEtjA9FyCD-6U9SBW0WRnHD88wHowoQVxAxbLC-LVMCwHYQIEUHbLCX6HD87Fohc/pubhtml?gid=0&single=true)
+## 2. Run the 30-day test
 
-The workbook has a public `Lead Tracker` tab with 40 blank prospect rows, sector and pipeline dropdowns, five constrained scoring inputs, automatic score and priority formulas, score color bands, overdue follow-up highlighting, filters, a frozen header, and alternating row colors. Its `Private Lead Tracker` tab is a formatted working copy for the signed-in owner. The published URL exposes the `Lead Tracker` tab only.
+| Days | Focus | Done when |
+|---|---|---|
+| 1–3 | Set up the private tracker, one clear website offer, and portfolio proof. | Every lead can have an owner, score, status, and next action. |
+| 4–10 | Research up to 40 active Houston businesses: 10 in each sector. | Each prospect is verified and scored; the list is ready to select from. |
+| 11–17 | Send a balanced first wave of 20 personal messages: five per sector. | The sent date, delivery, message version, and next follow-up are recorded. |
+| 18–25 | Complete follow-ups and handle real conversations. | Replies are recorded; suitable prospects get discovery and a scoped proposal. |
+| 26–30 | Review the evidence and choose the next small test. | One learning and one change for the next cycle are written down. |
 
-**Privacy:** The published link is view-only and anyone with it may view the public tab. Do not enter personal contact details or confidential prospect notes there. Use the `Private Lead Tracker` tab in the editable workbook for day-to-day lead work. The dashboard does not automatically read or write Google Sheets.
+On a working day, aim for 45–60 minutes of research, 30–45 minutes of outreach or due follow-ups, and 10 minutes to update the tracker. Use the dashboard checkboxes to see the next unfinished action. They save in the browser you are using.
 
-## The 30-day experiment
+## 3. Add and maintain leads
 
-- Research up to 40 qualified businesses: 10 in each of four sectors.
-- Score prospects using verified information; 7/10 is an initial priority, not an automatic outreach decision.
-- Send a balanced first wave of 20 personalized messages: five per sector.
-- Follow up after 3–4 business days and once more 7–10 days later; stop when someone replies.
-- Make a concept only for a qualified, interested prospect, and cap it at 90 minutes.
-- Review outcomes using delivered messages as the denominator. Wait for at least 10 delivered messages and completed follow-ups before judging a sector.
+Use one row per business in **Private Lead Tracker**. Verify details from the business's own site or another reliable source; do not guess. Record the sector, website, appropriate contact route, a specific verified opportunity, and the next action.
 
-Targets and price bands in the plan are working hypotheses, not guaranteed market benchmarks.
+### Score consistently
 
-## Files
+Enter the five score components in their input columns. The sheet totals them out of 10 and assigns a priority automatically:
 
-- [Dashboard](./Creova%20House%20%E2%80%94%20Quick%20Start%20Dashboard.html) — checklist, weekly metrics, conversion calculations, decision rules, and delivery checklist.
-- [Execution plan](./Creova%20House%20%E2%80%94%20Quick%20Start%20notes.md) — research, qualification, outreach, pricing, delivery, and review process.
+| Criterion | Range |
+|---|---:|
+| Real activity | 0–2 |
+| Sector fit | 0–2 |
+| Website improvement opportunity | 0–3 |
+| Payment capacity | 0–2 |
+| Accessibility of a contact route | 0–1 |
+
+A score of **7 or more is a prompt for human review**, not an automatic reason to contact. Check that the business is active, the improvement matters to its customers, and your offer fits.
+
+### Keep the pipeline accurate
+
+- Update a lead's status after each meaningful event: contact sent, reply, meeting, proposal, won, lost, or do not contact.
+- Record the actual first-contact date and the next follow-up. The `Next Follow-up (auto)` column calculates a suggested date from the last-contact date and follow-up count.
+- Increase the follow-up count when you send a follow-up; stop at two follow-ups after the first message, and stop the sequence as soon as the person replies.
+- Log the reply type, meeting, proposal amount, outcome, and a short factual note when relevant.
+- Keep the formula columns (ID, total score, priority, and automatic next follow-up) intact. Do not type over them.
+- If you add rows beyond the prepared 40, copy the last prepared row so formulas, dropdowns, and formatting continue, then check the new formulas before using it.
+
+Follow up once after **3–4 business days**, then once more **7–10 days after the first follow-up**. Be polite, relevant, and truthful. Do not bulk-send identical messages, scrape contact lists, or continue after an opt-out.
+
+## 4. Enter a weekly dashboard review
+
+Every Friday, open **Weekly review** in the dashboard and enter this week's numbers from the private tracker:
+
+1. For each sector, enter **new qualified leads added**, **messages delivered**, **positive replies**, and **meetings booked** for this week only.
+2. Enter all human replies, proposals sent, projects won, contract value won in USD, delivery hours, and prospecting/outreach hours.
+3. Write one useful learning, such as a recurring objection or a message detail that got a response.
+4. Choose the week-ending date and select **Save weekly review**.
+
+Enter delivered, personalized outreach—not drafts, bounced emails, or automated messages. Count human replies separately from positive replies. Keep weekly numbers as weekly increments; the dashboard combines saved weeks for cycle totals and rates. After saving, the current week's number fields and note clear for the next week. Saving another review with the same date replaces that saved week after confirmation.
+
+Dashboard checkboxes and reviews are stored only in this browser. They do not sync across devices. Avoid private browsing and do not clear browser data if you need to keep the local history. **Reset dashboard** clears local checklist and review data; it does not change the Google Sheet.
+
+## 5. Read the results
+
+Use the **Cycle conversion** and **Sector comparison** panels. A dash means there is not yet a usable denominator.
+
+| Measure | How to read it |
+|---|---|
+| Human reply rate | All human replies ÷ delivered messages |
+| Positive reply rate | Positive replies ÷ delivered messages |
+| Meeting rate | Meetings booked ÷ delivered messages |
+| Proposal-to-win rate | Projects won ÷ proposals sent |
+| Delivery rate | Contract value won ÷ delivery hours |
+| Prospecting hours per positive reply | Prospecting/outreach hours ÷ positive replies |
+
+Compare sectors using delivered messages, not the number of leads researched or messages attempted. Give a sector at least **10 delivered messages and all scheduled follow-ups** before treating its result as a signal. If the sample is smaller, record what happened but call it preliminary.
+
+Use the dashboard's decision rules as guardrails:
+
+- **No positive replies after 20 delivered messages and completed follow-ups:** pause the next batch; review the target audience, offer, and opening message before sending more.
+- **Replies but no meetings:** make the call to action or next step easier to accept.
+- **Meetings but no proposals:** review qualification and discovery; only propose when there is a real need, decision-maker, and next step.
+- **One sector looks weak:** do not drop it until it has enough delivered messages and follow-ups.
+- **Several price objections:** record the exact objection and test a smaller scope or clearer deliverables before lowering your rate.
+
+Do not treat these small-sample results as guaranteed market benchmarks. Change **one variable at a time**—sector, audience, offer, or message—so the next test teaches you something. Keep the starting prices in the execution plan as hypotheses; estimate hours before quoting and protect the $40/hour target by adjusting scope or declining work when needed.
+
+## 6. Keep the plan useful
+
+At the end of each week, update the tracker first, save the dashboard review, then add the learning and next test to the execution plan's decisions record. At the end of day 30:
+
+1. Note the total qualified leads, delivered messages, positive replies, meetings, proposals, wins, and time spent.
+2. Identify which step is losing prospects: targeting, message, follow-up, meeting, or proposal.
+3. Keep what has evidence behind it; choose one change for the next cycle.
+4. Update the plan's dates and targets to match the next cycle. Do not rewrite the history or count the same activity twice.
+
+If a result looks surprising, check that the tracker and weekly totals agree before changing the strategy.
+
+## Project files
+
+- [Dashboard](./Creova%20House%20%E2%80%94%20Quick%20Start%20Dashboard.html) — daily checklist and weekly measurement.
+- [Execution plan](./Creova%20House%20%E2%80%94%20Quick%20Start%20notes.md) — detailed work steps and project-delivery checklist.
 - [Arabic project playbook](./Creova_House_Client_Acquisition_and_Project_Playbook_AR-3.docx) — supporting reference.
-- [AGENTS.md](./AGENTS.md) — repository guidance for coding agents.
