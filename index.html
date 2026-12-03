@@ -205,15 +205,17 @@
     .phase-number { display: grid; width: 30px; height: 30px; flex: 0 0 auto; place-items: center; border-radius: 9px; background: #edf1e9; color: #44583a; font-size: 11px; font-weight: 750; }
     .phase-window { display: block; margin: 3px 0 0 39px; color: var(--muted); font-size: 11px; }
     .phase-count { color: var(--muted); font-size: 11px; white-space: nowrap; }
-    .task-list { display: grid; gap: 0; }
+    .task-list { display: grid; gap: 8px; }
     .task {
       display: grid;
       grid-template-columns: 18px minmax(0,1fr);
       gap: 9px;
       align-items: start;
       min-height: 44px;
-      padding: 9px 0;
-      border-top: 1px solid #edf0eb;
+      padding: 11px 12px;
+      border: 1px solid #edf0eb;
+      border-radius: 9px;
+      background: #fbfcfa;
       cursor: pointer;
       font-size: 13px;
       line-height: 1.45;
@@ -442,7 +444,7 @@
               </div>
               <p class="next-task" id="nextTask">Set up the lead sheet so every prospect has a next step.</p>
               <p class="next-hint">The linked sheet is public and view-only. Keep contact details, prospect notes, scores, and follow-up dates in a private tracker.</p>
-              <div class="progress-meta"><span>Acquisition plan</span><span id="planProgressLabel">0 / 18 complete</span></div>
+              <div class="progress-meta"><span>Acquisition plan</span><span id="planProgressLabel">0 / 19 complete</span></div>
               <div class="progress-track" role="progressbar" aria-label="Acquisition plan tasks complete" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="planProgress"><div class="progress-fill" id="planProgressFill"></div></div>
             </article>
             <article class="panel">
@@ -463,7 +465,7 @@
             <div>
               <p class="eyebrow">Execution</p>
               <h2 id="plan-title">The 30-day client-finding plan</h2>
-              <p>Check off work as you complete it. The linked sheet is a public, read-only view; keep private prospect contact details in a private tracker.</p>
+              <p>Check off work as you complete it. Checklist ticks save in this browser only. Use “Edit private tracker” for prospect records; the embedded sheet is read-only.</p>
             </div>
             <button type="button" class="button button-small" id="resetButton">Reset dashboard</button>
           </div>
@@ -480,12 +482,13 @@
             </article>
 
             <article class="phase-card">
-              <div class="phase-head"><div><div class="phase-title"><span class="phase-number">02</span><h3>Find and qualify</h3></div><span class="phase-window">Days 4–10 · 40 prospects</span></div><span class="phase-count" data-phase-count="research">0 / 4</span></div>
+              <div class="phase-head"><div><div class="phase-title"><span class="phase-number">02</span><h3>Find and qualify</h3></div><span class="phase-window">Days 4–10 · 40 prospects</span></div><span class="phase-count" data-phase-count="research">0 / 5</span></div>
               <div class="phase-progress"><span data-phase-bar="research"></span></div>
               <div class="task-list">
                 <label class="task"><input type="checkbox" data-plan-task="interior"><span>Find up to 10 active interior design or fit-out businesses in Houston.</span></label>
                 <label class="task"><input type="checkbox" data-plan-task="construction"><span>Find up to 10 active construction or landscaping businesses.</span></label>
-                <label class="task"><input type="checkbox" data-plan-task="property"><span>Find up to 10 active real-estate businesses and 10 private clinics.</span></label>
+                <label class="task"><input type="checkbox" data-plan-task="property"><span>Find up to 10 active real-estate businesses in Houston.</span></label>
+                <label class="task"><input type="checkbox" data-plan-task="clinic"><span>Find up to 10 active private clinics in Houston.</span></label>
                 <label class="task"><input type="checkbox" data-plan-task="score"><span>Score prospects out of 10; prioritize 7+ only after a human review.</span></label>
               </div>
             </article>
@@ -555,7 +558,7 @@
             </div>
           </div>
 
-          <p class="review-intro"><span><strong>Use delivered, personalized outreach as the denominator.</strong> Exclude bounced email and automated replies. Save only once per week.</span><label class="review-date">Week ending <input type="date" id="reviewDate" aria-label="Week ending date"></label></p>
+          <p class="review-intro"><span><strong>Use delivered, personalized outreach as the denominator.</strong> Exclude bounced email and automated replies. The weekly review and learning note save in this browser only, then appear under “Saved weekly reviews”—not in Google Sheets. Put notes about one prospect in that lead's private-sheet Notes cell.</span><label class="review-date">Week ending <input type="date" id="reviewDate" aria-label="Week ending date"></label></p>
 
           <div class="sector-grid" id="sectorInputs">
             <article class="sector-card" data-sector="interior">
@@ -616,7 +619,7 @@
               <h3>What did you learn?</h3>
               <label class="field" for="weekNote">One result, objection, or change to test next week<textarea id="weekNote" data-note maxlength="400"></textarea></label>
               <div class="review-actions">
-                <p class="save-status" id="saveStatus" role="status" aria-live="polite">Changes save in this browser.</p>
+                <p class="save-status" id="saveStatus" role="status" aria-live="polite">Draft and learning note save in this browser only—not in Google Sheets.</p>
                 <button class="button button-accent" type="button" id="saveReview">Save weekly review</button>
               </div>
             </div>
@@ -732,7 +735,7 @@
       ];
       const PLAN_GROUPS = {
         setup: ["sheet", "offer", "proof"],
-        research: ["interior", "construction", "property", "score"],
+        research: ["interior", "construction", "property", "clinic", "score"],
         outreach: ["batch", "personalize", "logoutreach", "followups"],
         sales: ["reply", "discovery", "proposal", "concept"],
         learn: ["weekly", "learn", "nextcycle"]
@@ -792,12 +795,13 @@
       }
 
       const state = loadState();
+      if (state.tasks.property && !Object.prototype.hasOwnProperty.call(state.tasks, "clinic")) state.tasks.clinic = true;
 
       function persist() {
         if (storageBlocked) return false;
         try {
           localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-          saveStatus.textContent = "Changes save in this browser.";
+          saveStatus.textContent = "Draft and learning note save in this browser only—not in Google Sheets.";
           return true;
         } catch (error) {
           storageBlocked = true;
@@ -1025,7 +1029,7 @@
         document.querySelector("[data-note]").value = "";
         persist();
         render();
-        saveStatus.textContent = `Weekly review saved for ${new Date(`${date}T12:00:00`).toLocaleDateString("en-US", { month: "short", day: "numeric" })}. Start entering the next week's results.`;
+        saveStatus.textContent = `Weekly review saved in this browser for ${new Date(`${date}T12:00:00`).toLocaleDateString("en-US", { month: "short", day: "numeric" })}. Start entering the next week's results.`;
       });
 
       document.getElementById("resetButton").addEventListener("click", () => {

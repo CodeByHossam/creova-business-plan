@@ -69,7 +69,7 @@ Every Friday, open **Weekly review** in the dashboard and enter this week's numb
 
 Enter delivered, personalized outreach—not drafts, bounced emails, or automated messages. Count human replies separately from positive replies. Keep weekly numbers as weekly increments; the dashboard combines saved weeks for cycle totals and rates. After saving, the current week's number fields and note clear for the next week. Saving another review with the same date replaces that saved week after confirmation.
 
-Dashboard checkboxes and reviews are stored only in this browser. They do not sync across devices. Avoid private browsing and do not clear browser data if you need to keep the local history. **Reset dashboard** clears local checklist and review data; it does not change the Google Sheet.
+Dashboard checkboxes, weekly numbers, and the “What did you learn?” observation are stored in this browser only. The observation appears in the dashboard's **Saved weekly reviews** history; it is **not** written to Google Sheets. Put notes about one specific prospect in that prospect's `Notes` cell in the private tracker. Dashboard data does not sync across devices. Avoid private browsing and do not clear browser data if you need to keep the local history. **Reset dashboard** clears local checklist and review data; it does not change the Google Sheet.
 
 ## 5. Read the results
 
