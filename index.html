@@ -164,7 +164,7 @@
     .pilot-count { flex: 0 0 auto; color: #52614a; font-size: 12px; text-align: right; }
     .pilot-count b { display: block; color: var(--ink); font-size: 20px; letter-spacing: -.04em; }
     .kpi-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px; margin-bottom: 22px; }
-    .kpi-card, .panel, .phase-card, .sector-card {
+    .kpi-card, .panel, .phase-card {
       border: 1px solid var(--line);
       border-radius: var(--radius);
       background: var(--surface);
@@ -227,57 +227,6 @@
 
     .review-intro { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin: 0 0 14px; padding: 12px 15px; border-radius: 10px; background: var(--blue); color: #34495c; font-size: 13px; }
     .review-intro strong { color: #263d53; }
-    .review-date { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
-    .review-date input { width: 150px; }
-    .sector-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; }
-    .sector-card { padding: 17px; }
-    .sector-card h3 { margin-bottom: 13px; }
-    .metric-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
-    .field { display: grid; gap: 5px; color: var(--muted); font-size: 11px; }
-    .field input, .field textarea, input[type="date"] {
-      width: 100%;
-      min-width: 0;
-      min-height: 44px;
-      padding: 8px 10px;
-      border: 1px solid #d7ded6;
-      border-radius: 8px;
-      background: #fff;
-      color: var(--ink);
-      font-size: 14px;
-      font-variant-numeric: tabular-nums;
-    }
-    .field input:focus, .field textarea:focus, input[type="date"]:focus { border-color: #718e53; outline: 3px solid rgba(113,142,83,.2); }
-    .sector-summary { margin: 12px 0 0; padding-top: 10px; border-top: 1px solid #edf0eb; color: var(--muted); font-size: 12px; }
-    .sector-summary strong { color: var(--ink); }
-    .review-bottom { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 14px; margin-top: 14px; }
-    .review-block { padding: 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
-    .review-block h3 { margin-bottom: 13px; }
-    .commercial-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
-    .field textarea { min-height: 82px; resize: vertical; }
-    .review-actions { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 14px; }
-    .save-status { min-height: 20px; margin: 0; color: var(--muted); font-size: 12px; }
-    .storage-notice { margin: 0 0 16px; padding: 12px 14px; border: 1px solid #e4b7b2; border-radius: 9px; background: #fff0ed; color: #742d28; font-size: 13px; }
-
-    .results-grid { display: grid; grid-template-columns: minmax(0,1.05fr) minmax(0,.95fr); gap: 14px; margin-top: 14px; }
-    .rate-list { display: grid; gap: 0; margin: 0; }
-    .rate-row { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid #edf0eb; font-size: 13px; }
-    .rate-row:last-child { border-bottom: 0; }
-    .rate-row dt { color: var(--muted); }
-    .rate-row dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; }
-    .benchmark-note { margin: 12px 0 0; padding: 11px 12px; border-radius: 8px; background: #f6f1e4; color: #5d5137; font-size: 12px; }
-    .sector-results { display: grid; gap: 10px; }
-    .sector-result { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 7px 12px; padding: 11px 0; border-bottom: 1px solid #edf0eb; }
-    .sector-result:last-child { border-bottom: 0; }
-    .sector-result-name { font-size: 13px; font-weight: 650; }
-    .sector-result-rate { font-size: 13px; font-weight: 750; font-variant-numeric: tabular-nums; }
-    .sector-result-meta { grid-column: 1 / -1; color: var(--muted); font-size: 11px; }
-    .history-list { display: grid; gap: 9px; margin: 0; padding: 0; list-style: none; }
-    .history-empty { padding: 14px; border-radius: 9px; background: #f5f7f3; color: var(--muted); font-size: 13px; }
-    .history-item { display: grid; grid-template-columns: 100px minmax(0,1fr); gap: 10px 14px; padding: 12px; border: 1px solid #e6eae4; border-radius: 9px; }
-    .history-date { font-size: 12px; font-weight: 700; }
-    .history-summary { color: var(--muted); font-size: 12px; }
-    .history-note { grid-column: 2; margin: -4px 0 0; color: var(--ink-soft); font-size: 12px; }
-
     .sheet-panel { overflow: hidden; padding: 0; }
     .sheet-panel-head { display: flex; justify-content: space-between; align-items: start; gap: 14px; padding: 19px 20px; }
     .sheet-panel-head p { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
@@ -298,6 +247,8 @@
     .delivery-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
     .delivery-group h3 { margin-bottom: 8px; color: var(--ink-soft); }
     .delivery-group .task { border-color: #f0f2ef; font-size: 12px; }
+    .phase-progress { display: none; }
+    .task-sheet-link { flex: 0 0 auto; white-space: nowrap; }
     .footer-note { margin: 40px 0 0; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
     .footer-note a { text-underline-offset: 3px; }
 
@@ -324,31 +275,26 @@
       .page-heading { display: block; }
       .heading-actions { margin-top: 16px; }
       .pilot-banner { align-items: start; }
-      .overview-grid, .results-grid, .review-bottom { grid-template-columns: 1fr; }
-      .phase-grid, .sector-grid { grid-template-columns: 1fr; }
+      .overview-grid { grid-template-columns: 1fr; }
+      .phase-grid { grid-template-columns: 1fr; }
       .section-heading { align-items: start; flex-direction: column; }
       .review-intro { align-items: start; flex-direction: column; }
-      .review-date { width: 100%; justify-content: space-between; }
-      .review-date input { width: auto; }
       .delivery-grid { grid-template-columns: 1fr; }
       .sheet-frame { height: 600px; }
       .sheet-panel-head { flex-direction: column; }
-      .history-item { grid-template-columns: 1fr; gap: 3px; }
-      .history-note { grid-column: 1; margin-top: 3px; }
     }
     @media (max-width: 380px) {
       main { width: min(100% - 24px, 560px); }
       .kpi-card { min-height: 108px; padding: 14px; }
       .kpi-value { font-size: 26px; }
       .panel, .phase-card { padding: 15px; }
-      .metric-grid, .commercial-grid { gap: 8px; }
       .pilot-count { font-size: 11px; }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
     }
     @media print {
-      .sidebar, .topbar, .heading-actions, .review-actions, .footer-note, .skip-link { display: none !important; }
+      .sidebar, .topbar, .heading-actions, .footer-note, .skip-link { display: none !important; }
       .app-shell { display: block; }
       main { width: 100%; padding: 0; }
       .panel, .kpi-card, .phase-card, .sector-card { box-shadow: none; break-inside: avoid; }
@@ -390,7 +336,7 @@
       </header>
 
       <main id="main">
-        <div id="storageNotice" class="storage-notice" role="alert" hidden></div>
+
         <section id="overview" aria-labelledby="page-title">
           <div class="page-heading">
             <div>
@@ -399,6 +345,8 @@
               <p class="lede">A 30-day test to find the right clients, start useful conversations, and learn what to improve.</p>
             </div>
             <div class="heading-actions">
+              <a class="button button-primary" href="https://docs.google.com/spreadsheets/d/1NtfBNXHCDUsNH-VvLE2YgQgMMiUwxodxpLGIcYTWybE/edit?gid=1869982309#gid=1869982309" target="_blank" rel="noopener noreferrer">Open cloud dashboard ↗</a>
+              <a class="button" href="https://docs.google.com/spreadsheets/d/1NtfBNXHCDUsNH-VvLE2YgQgMMiUwxodxpLGIcYTWybE/edit?gid=514017587#gid=514017587" target="_blank" rel="noopener noreferrer">Update plan progress ↗</a>
               <a class="button button-primary" href="https://docs.google.com/spreadsheets/d/1NtfBNXHCDUsNH-VvLE2YgQgMMiUwxodxpLGIcYTWybE/edit?gid=1759472389#gid=1759472389" target="_blank" rel="noopener noreferrer">Edit private tracker ↗</a>
               <a class="button" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vTSNAuMHyUe6tmupEtjA9FyCD-6U9SBW0WRnHD88wHowoQVxAxbLC-LVMCwHYQIEUHbLCX6HD87Fohc/pubhtml?gid=0&amp;single=true" target="_blank" rel="noopener noreferrer">View public sheet ↗</a>
               <a class="button" href="Creova%20House%20%E2%80%94%20Quick%20Start%20notes.md">Open working plan</a>
@@ -408,44 +356,46 @@
           <div class="pilot-banner">
             <div>
               <strong>Test four sectors before choosing a winner.</strong>
-              <p>Research 40 qualified businesses. Start with 20 personalized messages, five per sector. Review evidence before expanding.</p>
+              <p>Research 40 qualified businesses. Start with 20 personalized messages, five per sector. Record every step in the private Google workbook.</p>
             </div>
-            <div class="pilot-count"><b id="cycleDay">Day 1 / 30</b><span id="todayLabel"></span></div>
+            <div class="pilot-count"><b>30-day pilot</b><span>Four sectors · one weekly review</span></div>
           </div>
 
           <div class="kpi-grid" aria-label="Current cycle results">
             <article class="kpi-card">
               <div class="kpi-top"><span>Qualified prospects</span><span class="kpi-mark" aria-hidden="true"></span></div>
-              <strong class="kpi-value" id="kpiLeads">0</strong>
-              <span class="kpi-note">target 40 · from weekly reviews</span>
+              <strong class="kpi-value">40</strong>
+              <span class="kpi-note">pilot target · see live total in Google Sheets</span>
             </article>
             <article class="kpi-card">
-              <div class="kpi-top"><span>Messages sent</span><span class="kpi-mark" aria-hidden="true"></span></div>
-              <strong class="kpi-value" id="kpiSent">0</strong>
-              <span class="kpi-note">personalized, delivered outreach</span>
+              <div class="kpi-top"><span>First messages</span><span class="kpi-mark" aria-hidden="true"></span></div>
+              <strong class="kpi-value">20</strong>
+              <span class="kpi-note">pilot target · five per sector</span>
             </article>
             <article class="kpi-card">
-              <div class="kpi-top"><span>Positive replies</span><span class="kpi-mark" aria-hidden="true"></span></div>
-              <strong class="kpi-value" id="kpiPositive">0</strong>
-              <span class="kpi-note" id="kpiReplyRate">rate appears after outreach</span>
+              <div class="kpi-top"><span>Sectors tested</span><span class="kpi-mark" aria-hidden="true"></span></div>
+              <strong class="kpi-value">4</strong>
+              <span class="kpi-note">compare delivered-message results</span>
             </article>
             <article class="kpi-card">
-              <div class="kpi-top"><span>Meetings booked</span><span class="kpi-mark" aria-hidden="true"></span></div>
-              <strong class="kpi-value" id="kpiMeetings">0</strong>
-              <span class="kpi-note" id="kpiMeetingRate">rate appears after outreach</span>
+              <div class="kpi-top"><span>Review cadence</span><span class="kpi-mark" aria-hidden="true"></span></div>
+              <strong class="kpi-value">Weekly</strong>
+              <span class="kpi-note">observations stay in Google Sheets</span>
             </article>
           </div>
 
           <div class="overview-grid">
             <article class="panel">
               <div class="panel-head">
-                <div><h2>Next action</h2><p>Work the plan in order. Change the focus when evidence says to.</p></div>
-                <span class="status-pill" id="nextStatus">Ready to start</span>
+                <div><h2>One source of truth</h2><p>Enter progress, outreach, and weekly learning in the private workbook.</p></div>
+                <span class="status-pill">Saved to Drive</span>
               </div>
-              <p class="next-task" id="nextTask">Set up the lead sheet so every prospect has a next step.</p>
-              <p class="next-hint">The linked sheet is public and view-only. Keep contact details, prospect notes, scores, and follow-up dates in a private tracker.</p>
-              <div class="progress-meta"><span>Acquisition plan</span><span id="planProgressLabel">0 / 19 complete</span></div>
-              <div class="progress-track" role="progressbar" aria-label="Acquisition plan tasks complete" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="planProgress"><div class="progress-fill" id="planProgressFill"></div></div>
+              <p class="next-task">Update the plan status, record this week's activity, then check the scorecard.</p>
+              <p class="next-hint">Google Sheets is the saved record. The public embedded tab is view-only; keep prospect details in the private workbook.</p>
+              <div class="heading-actions">
+                <a class="button button-small button-accent" href="https://docs.google.com/spreadsheets/d/1NtfBNXHCDUsNH-VvLE2YgQgMMiUwxodxpLGIcYTWybE/edit?gid=1869982309#gid=1869982309" target="_blank" rel="noopener noreferrer">Open scorecard ↗</a>
+                <a class="button button-small" href="https://docs.google.com/spreadsheets/d/1NtfBNXHCDUsNH-VvLE2YgQgMMiUwxodxpLGIcYTWybE/edit?gid=1340880777#gid=1340880777" target="_blank" rel="noopener noreferrer">Enter weekly activity ↗</a>
+              </div>
             </article>
             <article class="panel">
               <div class="panel-head">
@@ -465,14 +415,14 @@
             <div>
               <p class="eyebrow">Execution</p>
               <h2 id="plan-title">The 30-day client-finding plan</h2>
-              <p>Check off work as you complete it. Checklist ticks save in this browser only. Use “Edit private tracker” for prospect records; the embedded sheet is read-only.</p>
+              <p>Use the status dropdowns in the private Google Sheet to mark each step. The links beside tasks open the matching cloud row; Google Sheets saves changes to Drive.</p>
             </div>
-            <button type="button" class="button button-small" id="resetButton">Reset dashboard</button>
+            <a class="button button-small" href="https://docs.google.com/spreadsheets/d/1NtfBNXHCDUsNH-VvLE2YgQgMMiUwxodxpLGIcYTWybE/edit?gid=514017587#gid=514017587" target="_blank" rel="noopener noreferrer">Open plan progress ↗</a>
           </div>
 
           <div class="phase-grid">
             <article class="phase-card">
-              <div class="phase-head"><div><div class="phase-title"><span class="phase-number">01</span><h3>Set the system</h3></div><span class="phase-window">Days 1–3 · one-time setup</span></div><span class="phase-count" data-phase-count="setup">0 / 3</span></div>
+              <div class="phase-head"><div><div class="phase-title"><span class="phase-number">01</span><h3>Set the system</h3></div><span class="phase-window">Days 1–3 · one-time setup</span></div><span class="phase-count">3 tasks</span></div>
               <div class="phase-progress"><span data-phase-bar="setup"></span></div>
               <div class="task-list">
                 <label class="task"><input type="checkbox" data-plan-task="sheet"><span>Set up a private lead tracker for contact details, scores, status, and follow-up dates.</span></label>
@@ -482,7 +432,7 @@
             </article>
 
             <article class="phase-card">
-              <div class="phase-head"><div><div class="phase-title"><span class="phase-number">02</span><h3>Find and qualify</h3></div><span class="phase-window">Days 4–10 · 40 prospects</span></div><span class="phase-count" data-phase-count="research">0 / 5</span></div>
+              <div class="phase-head"><div><div class="phase-title"><span class="phase-number">02</span><h3>Find and qualify</h3></div><span class="phase-window">Days 4–10 · 40 prospects</span></div><span class="phase-count">5 tasks</span></div>
               <div class="phase-progress"><span data-phase-bar="research"></span></div>
               <div class="task-list">
                 <label class="task"><input type="checkbox" data-plan-task="interior"><span>Find up to 10 active interior design or fit-out businesses in Houston.</span></label>
@@ -494,7 +444,7 @@
             </article>
 
             <article class="phase-card">
-              <div class="phase-head"><div><div class="phase-title"><span class="phase-number">03</span><h3>Test the first message</h3></div><span class="phase-window">Days 11–17 · 20 messages</span></div><span class="phase-count" data-phase-count="outreach">0 / 4</span></div>
+              <div class="phase-head"><div><div class="phase-title"><span class="phase-number">03</span><h3>Test the first message</h3></div><span class="phase-window">Days 11–17 · 20 messages</span></div><span class="phase-count">4 tasks</span></div>
               <div class="phase-progress"><span data-phase-bar="outreach"></span></div>
               <div class="task-list">
                 <label class="task"><input type="checkbox" data-plan-task="batch"><span>Choose five qualified prospects from each sector for a balanced first batch.</span></label>
@@ -505,7 +455,7 @@
             </article>
 
             <article class="phase-card">
-              <div class="phase-head"><div><div class="phase-title"><span class="phase-number">04</span><h3>Turn interest into a project</h3></div><span class="phase-window">Days 18–25 · qualified conversations</span></div><span class="phase-count" data-phase-count="sales">0 / 4</span></div>
+              <div class="phase-head"><div><div class="phase-title"><span class="phase-number">04</span><h3>Turn interest into a project</h3></div><span class="phase-window">Days 18–25 · qualified conversations</span></div><span class="phase-count">4 tasks</span></div>
               <div class="phase-progress"><span data-phase-bar="sales"></span></div>
               <div class="task-list">
                 <label class="task"><input type="checkbox" data-plan-task="reply"><span>Stop automated follow-ups when someone replies; record the outcome and respond personally.</span></label>
@@ -516,7 +466,7 @@
             </article>
 
             <article class="phase-card">
-              <div class="phase-head"><div><div class="phase-title"><span class="phase-number">05</span><h3>Review and adjust</h3></div><span class="phase-window">Days 26–30 · decide the next test</span></div><span class="phase-count" data-phase-count="learn">0 / 3</span></div>
+              <div class="phase-head"><div><div class="phase-title"><span class="phase-number">05</span><h3>Review and adjust</h3></div><span class="phase-window">Days 26–30 · decide the next test</span></div><span class="phase-count">3 tasks</span></div>
               <div class="phase-progress"><span data-phase-bar="learn"></span></div>
               <div class="task-list">
                 <label class="task"><input type="checkbox" data-plan-task="weekly"><span>Save weekly activity and outcomes; compare sectors using delivered messages as the denominator.</span></label>
@@ -552,102 +502,30 @@
         <section id="review" class="section" aria-labelledby="review-title">
           <div class="section-heading">
             <div>
-              <p class="eyebrow">Measurement</p>
+              <p class="eyebrow">Measurement · saved in Google Sheets</p>
               <h2 id="review-title">Weekly review</h2>
-              <p>Every Friday, enter this week's totals from your private tracker. Save a dated snapshot to build a simple history.</p>
+              <p>Record sector activity and your learning in the workbook. The scorecard compares results automatically.</p>
+            </div>
+            <div class="heading-actions">
+              <a class="button button-small button-accent" href="https://docs.google.com/spreadsheets/d/1NtfBNXHCDUsNH-VvLE2YgQgMMiUwxodxpLGIcYTWybE/edit?gid=1340880777#gid=1340880777" target="_blank" rel="noopener noreferrer">Enter weekly activity ↗</a>
+              <a class="button button-small" href="https://docs.google.com/spreadsheets/d/1NtfBNXHCDUsNH-VvLE2YgQgMMiUwxodxpLGIcYTWybE/edit?gid=846530975#gid=846530975" target="_blank" rel="noopener noreferrer">Write weekly learning ↗</a>
+              <a class="button button-small" href="https://docs.google.com/spreadsheets/d/1NtfBNXHCDUsNH-VvLE2YgQgMMiUwxodxpLGIcYTWybE/edit?gid=1869982309#gid=1869982309" target="_blank" rel="noopener noreferrer">View scorecard ↗</a>
             </div>
           </div>
 
-          <p class="review-intro"><span><strong>Use delivered, personalized outreach as the denominator.</strong> Exclude bounced email and automated replies. The weekly review and learning note save in this browser only, then appear under “Saved weekly reviews”—not in Google Sheets. Put notes about one prospect in that lead's private-sheet Notes cell.</span><label class="review-date">Week ending <input type="date" id="reviewDate" aria-label="Week ending date"></label></p>
+          <p class="review-intro"><span><strong>Use delivered, personalized outreach as the denominator.</strong> Exclude bounced email and automated replies. Enter the weekly counts and observations in the private Google workbook; its scorecard updates from those rows. Put notes about one prospect in that lead's private-sheet Notes cell.</span></p>
 
-          <div class="sector-grid" id="sectorInputs">
-            <article class="sector-card" data-sector="interior">
-              <h3>Interior design / fit-out</h3>
-              <div class="metric-grid">
-                <label class="field">Qualified leads added<input type="number" min="0" step="1" data-metric="sectors.interior.leads"></label>
-                <label class="field">Messages delivered<input type="number" min="0" step="1" data-metric="sectors.interior.sent"></label>
-                <label class="field">Positive replies<input type="number" min="0" step="1" data-metric="sectors.interior.positive"></label>
-                <label class="field">Meetings booked<input type="number" min="0" step="1" data-metric="sectors.interior.meetings"></label>
-              </div>
-              <p class="sector-summary" data-sector-summary="interior">Cycle to date: <strong>0 delivered</strong></p>
-            </article>
-            <article class="sector-card" data-sector="construction">
-              <h3>Construction / landscaping</h3>
-              <div class="metric-grid">
-                <label class="field">Qualified leads added<input type="number" min="0" step="1" data-metric="sectors.construction.leads"></label>
-                <label class="field">Messages delivered<input type="number" min="0" step="1" data-metric="sectors.construction.sent"></label>
-                <label class="field">Positive replies<input type="number" min="0" step="1" data-metric="sectors.construction.positive"></label>
-                <label class="field">Meetings booked<input type="number" min="0" step="1" data-metric="sectors.construction.meetings"></label>
-              </div>
-              <p class="sector-summary" data-sector-summary="construction">Cycle to date: <strong>0 delivered</strong></p>
-            </article>
-            <article class="sector-card" data-sector="property">
-              <h3>Real estate</h3>
-              <div class="metric-grid">
-                <label class="field">Qualified leads added<input type="number" min="0" step="1" data-metric="sectors.property.leads"></label>
-                <label class="field">Messages delivered<input type="number" min="0" step="1" data-metric="sectors.property.sent"></label>
-                <label class="field">Positive replies<input type="number" min="0" step="1" data-metric="sectors.property.positive"></label>
-                <label class="field">Meetings booked<input type="number" min="0" step="1" data-metric="sectors.property.meetings"></label>
-              </div>
-              <p class="sector-summary" data-sector-summary="property">Cycle to date: <strong>0 delivered</strong></p>
-            </article>
-            <article class="sector-card" data-sector="clinic">
-              <h3>Private clinics</h3>
-              <div class="metric-grid">
-                <label class="field">Qualified leads added<input type="number" min="0" step="1" data-metric="sectors.clinic.leads"></label>
-                <label class="field">Messages delivered<input type="number" min="0" step="1" data-metric="sectors.clinic.sent"></label>
-                <label class="field">Positive replies<input type="number" min="0" step="1" data-metric="sectors.clinic.positive"></label>
-                <label class="field">Meetings booked<input type="number" min="0" step="1" data-metric="sectors.clinic.meetings"></label>
-              </div>
-              <p class="sector-summary" data-sector-summary="clinic">Cycle to date: <strong>0 delivered</strong></p>
-            </article>
-          </div>
-
-          <div class="review-bottom">
-            <div class="review-block">
-              <h3>Sales outcomes this week</h3>
-              <div class="commercial-grid">
-                <label class="field">All human replies<input type="number" min="0" step="1" data-metric="allReplies"></label>
-                <label class="field">Proposals sent<input type="number" min="0" step="1" data-metric="proposals"></label>
-                <label class="field">Projects won<input type="number" min="0" step="1" data-metric="wins"></label>
-                <label class="field">Contract value won (USD)<input type="number" min="0" step="50" data-metric="revenue"></label>
-                <label class="field">Delivery hours logged<input type="number" min="0" step="0.5" data-metric="hours"></label>
-                <label class="field">Prospecting and outreach hours<input type="number" min="0" step="0.5" data-metric="acquisitionHours"></label>
-              </div>
-            </div>
-            <div class="review-block">
-              <h3>What did you learn?</h3>
-              <label class="field" for="weekNote">One result, objection, or change to test next week<textarea id="weekNote" data-note maxlength="400"></textarea></label>
-              <div class="review-actions">
-                <p class="save-status" id="saveStatus" role="status" aria-live="polite">Draft and learning note save in this browser only—not in Google Sheets.</p>
-                <button class="button button-accent" type="button" id="saveReview">Save weekly review</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="results-grid">
+          <div class="overview-grid">
             <article class="panel">
-              <div class="panel-head"><div><h2>Cycle conversion</h2><p>Calculated from saved weeks and this week's draft.</p></div></div>
-              <dl class="rate-list">
-                <div class="rate-row"><dt>Human reply rate</dt><dd id="rateReplies">—</dd></div>
-                <div class="rate-row"><dt>Positive reply rate</dt><dd id="ratePositive">—</dd></div>
-                <div class="rate-row"><dt>Meeting rate</dt><dd id="rateMeetings">—</dd></div>
-                <div class="rate-row"><dt>Proposal-to-win rate</dt><dd id="rateWins">—</dd></div>
-                <div class="rate-row"><dt>Delivery rate (won value ÷ delivery hours)</dt><dd id="rateHourly">—</dd></div>
-                <div class="rate-row"><dt>Prospecting hours per positive reply</dt><dd id="rateAcquisition">—</dd></div>
-              </dl>
-              <p class="benchmark-note">Don't judge the pilot from a handful of messages. Review a sector after at least 10 delivered messages and all scheduled follow-ups.</p>
+              <div class="panel-head"><div><h2>1. Record activity</h2><p>One row per sector per week. Enter leads, delivered messages, human and positive replies, and meetings.</p></div></div>
+              <a class="button button-small button-accent" href="https://docs.google.com/spreadsheets/d/1NtfBNXHCDUsNH-VvLE2YgQgMMiUwxodxpLGIcYTWybE/edit?gid=1340880777#gid=1340880777" target="_blank" rel="noopener noreferrer">Open Weekly Activity ↗</a>
             </article>
             <article class="panel">
-              <div class="panel-head"><div><h2>Sector comparison</h2><p>Positive replies and meetings by delivered message.</p></div></div>
-              <div class="sector-results" id="sectorResults" aria-live="polite"></div>
+              <div class="panel-head"><div><h2>2. Save the learning</h2><p>Capture proposals, wins, hours, the strongest message, objections, and the next test.</p></div></div>
+              <a class="button button-small button-accent" href="https://docs.google.com/spreadsheets/d/1NtfBNXHCDUsNH-VvLE2YgQgMMiUwxodxpLGIcYTWybE/edit?gid=846530975#gid=846530975" target="_blank" rel="noopener noreferrer">Open Weekly Reviews ↗</a>
             </article>
           </div>
 
-          <article class="panel" style="margin-top:14px">
-            <div class="panel-head"><div><h2>Saved weekly reviews</h2><p>Your local history helps you compare what changed week to week.</p></div></div>
-            <ul class="history-list" id="historyList"><li class="history-empty">No weekly reviews saved yet.</li></ul>
-          </article>
         </section>
 
         <section id="decisions" class="section" aria-labelledby="decisions-title">
@@ -673,7 +551,7 @@
 
         <section id="delivery" class="section" aria-labelledby="delivery-title">
           <div class="section-heading">
-            <div><p class="eyebrow">After the sale</p><h2 id="delivery-title">Client delivery checklist</h2><p>Open this only when a client signs. Each item saves with the rest of the dashboard.</p></div>
+            <div><p class="eyebrow">After the sale</p><h2 id="delivery-title">Client delivery checklist</h2><p>Open this only when a client signs. Update each status in the private Plan Progress tab.</p></div>
           </div>
           <details class="delivery">
             <summary>Open project delivery checklist</summary>
@@ -718,333 +596,35 @@
           </details>
         </section>
 
-        <p class="footer-note">Dashboard checklists and weekly reviews save in this browser only. The linked Google Sheet is published and view-only, so anyone with its link may see its contents. Do not put private contact details or confidential prospect notes in a published sheet. Keep a browser backup if you clear site data. <a href="Creova%20House%20%E2%80%94%20Quick%20Start%20notes.md">Open the working plan</a>.</p>
+        <p class="footer-note">Progress, lead records, weekly activity, and learning are stored in the private Google workbook, not in this browser. The embedded published sheet is view-only and visible to anyone with its link; never put private contact details or confidential prospect notes there. <a href="Creova%20House%20%E2%80%94%20Quick%20Start%20notes.md">Open the working plan</a>.</p>
       </main>
     </div>
   </div>
 
   <script>
     (() => {
-      const STORAGE_KEY = "creova-dashboard-v2";
-      const LEGACY_KEY = "creova-dashboard-v1";
-      const SECTORS = [
-        { key: "interior", name: "Interior design / fit-out" },
-        { key: "construction", name: "Construction / landscaping" },
-        { key: "property", name: "Real estate" },
-        { key: "clinic", name: "Private clinics" }
-      ];
-      const PLAN_GROUPS = {
-        setup: ["sheet", "offer", "proof"],
-        research: ["interior", "construction", "property", "clinic", "score"],
-        outreach: ["batch", "personalize", "logoutreach", "followups"],
-        sales: ["reply", "discovery", "proposal", "concept"],
-        learn: ["weekly", "learn", "nextcycle"]
-      };
-      const METRIC_KEYS = ["leads", "sent", "positive", "meetings"];
-      const emptyMetrics = () => ({
-        sectors: Object.fromEntries(SECTORS.map(({ key }) => [key, { leads: 0, sent: 0, positive: 0, meetings: 0 }])),
-        allReplies: 0,
-        proposals: 0,
-        wins: 0,
-        revenue: 0,
-        hours: 0,
-        acquisitionHours: 0
-      });
-      const freshState = () => ({ tasks: {}, current: emptyMetrics(), note: "", history: [] });
-      const notice = document.getElementById("storageNotice");
-      const saveStatus = document.getElementById("saveStatus");
-      let storageBlocked = false;
-
-      function showStorageError(message) {
-        notice.hidden = false;
-        notice.textContent = message;
-        saveStatus.textContent = "Local saving is unavailable.";
-      }
-
-      function loadState() {
-        try {
-          const stored = localStorage.getItem(STORAGE_KEY);
-          if (stored) {
-            const parsed = JSON.parse(stored);
-            if (!parsed || typeof parsed !== "object" || !parsed.tasks || !parsed.current || !Array.isArray(parsed.history)) {
-              throw new Error("Saved dashboard data has an unexpected format.");
-            }
-            const state = freshState();
-            state.tasks = parsed.tasks;
-            state.history = parsed.history;
-            state.note = typeof parsed.note === "string" ? parsed.note : "";
-            state.current = Object.assign(emptyMetrics(), parsed.current);
-            state.current.sectors = Object.assign(emptyMetrics().sectors, parsed.current.sectors || {});
-            return state;
-          }
-          const state = freshState();
-          const legacy = localStorage.getItem(LEGACY_KEY);
-          if (legacy) {
-            const oldTasks = JSON.parse(legacy);
-            const deliveryKey = /^(?:x[a-d]|y[a-c]|z[a-d]|d[a-e]|e[a-d]|f[a-h]|g[a-d]|c[a-e])$/;
-            Object.keys(oldTasks).forEach((key) => {
-              if (deliveryKey.test(key) && oldTasks[key]) state.tasks[key] = true;
-            });
-          }
-          return state;
-        } catch (error) {
-          storageBlocked = true;
-          showStorageError("Saved dashboard data could not be read. It has not been overwritten. Check browser storage or reset the dashboard explicitly to start again.");
-          return freshState();
-        }
-      }
-
-      const state = loadState();
-      if (state.tasks.property && !Object.prototype.hasOwnProperty.call(state.tasks, "clinic")) state.tasks.clinic = true;
-
-      function persist() {
-        if (storageBlocked) return false;
-        try {
-          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-          saveStatus.textContent = "Draft and learning note save in this browser only—not in Google Sheets.";
-          return true;
-        } catch (error) {
-          storageBlocked = true;
-          showStorageError("The browser could not save this dashboard. Your Google Sheet is unaffected; avoid closing this tab until you have copied any new notes.");
-          return false;
-        }
-      }
-
-      function localDateString(date) {
-        const year = date.getFullYear();
-        const month = String(date.getMonth() + 1).padStart(2, "0");
-        const day = String(date.getDate()).padStart(2, "0");
-        return `${year}-${month}-${day}`;
-      }
-
-      function readPath(object, path) {
-        return path.reduce((value, key) => value && value[key], object);
-      }
-
-      function writePath(object, path, value) {
-        let current = object;
-        path.slice(0, -1).forEach((key) => { current = current[key]; });
-        current[path[path.length - 1]] = value;
-      }
-
-      function numeric(value) {
-        const parsed = Number(value);
-        return Number.isFinite(parsed) && parsed > 0 ? parsed : 0;
-      }
-
-      function totals() {
-        const result = emptyMetrics();
-        const weeks = [...state.history.map((item) => item.metrics), state.current];
-        weeks.forEach((week) => {
-          SECTORS.forEach(({ key }) => {
-            METRIC_KEYS.forEach((metric) => {
-              result.sectors[key][metric] += numeric(week.sectors && week.sectors[key] && week.sectors[key][metric]);
-            });
-          });
-          ["allReplies", "proposals", "wins", "revenue", "hours", "acquisitionHours"].forEach((key) => {
-            result[key] += numeric(week[key]);
-          });
-        });
-        return result;
-      }
-
-      function percent(numerator, denominator) {
-        return denominator ? `${(numerator / denominator * 100).toFixed(1)}%` : "—";
-      }
-
-      function formatMoney(value) {
-        return new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 }).format(value);
-      }
-
-      function setText(id, value) {
-        document.getElementById(id).textContent = value;
-      }
-
-      function renderSectors(total) {
-        const results = document.getElementById("sectorResults");
-        results.replaceChildren();
-        SECTORS.forEach(({ key, name }) => {
-          const data = total.sectors[key];
+      const progressUrl = "https://docs.google.com/spreadsheets/d/1NtfBNXHCDUsNH-VvLE2YgQgMMiUwxodxpLGIcYTWybE/edit?gid=514017587";
+      const replaceTasks = (selector, firstRow) => {
+        document.querySelectorAll(selector).forEach((input, index) => {
+          const label = input.closest("label.task");
+          const description = label.querySelector("span");
           const row = document.createElement("div");
-          row.className = "sector-result";
-          const title = document.createElement("span");
-          title.className = "sector-result-name";
-          title.textContent = name;
-          const rate = document.createElement("span");
-          rate.className = "sector-result-rate";
-          rate.textContent = percent(data.positive, data.sent);
-          const meta = document.createElement("span");
-          meta.className = "sector-result-meta";
-          meta.textContent = `${data.sent} delivered · ${data.positive} positive replies · ${data.meetings} meetings`;
-          row.append(title, rate, meta);
-          results.append(row);
-          const summary = document.querySelector(`[data-sector-summary="${key}"]`);
-          summary.textContent = `Cycle to date: ${data.sent} delivered · ${data.positive} positive (${percent(data.positive, data.sent)})`;
+          row.className = "task";
+          const text = document.createElement("span");
+          text.textContent = description.textContent;
+          const link = document.createElement("a");
+          link.className = "button button-small task-sheet-link";
+          link.href = `${progressUrl}#gid=514017587&range=E${firstRow + index}`;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.textContent = "Update in Sheets";
+          link.setAttribute("aria-label", `Update status in Google Sheets: ${description.textContent}`);
+          row.append(text, link);
+          label.replaceWith(row);
         });
-      }
-
-      function renderHistory() {
-        const list = document.getElementById("historyList");
-        list.replaceChildren();
-        if (!state.history.length) {
-          const empty = document.createElement("li");
-          empty.className = "history-empty";
-          empty.textContent = "No weekly reviews saved yet.";
-          list.append(empty);
-          return;
-        }
-        [...state.history].sort((a, b) => b.date.localeCompare(a.date)).forEach((item) => {
-          const sent = SECTORS.reduce((sum, { key }) => sum + numeric(item.metrics.sectors[key].sent), 0);
-          const leads = SECTORS.reduce((sum, { key }) => sum + numeric(item.metrics.sectors[key].leads), 0);
-          const positive = SECTORS.reduce((sum, { key }) => sum + numeric(item.metrics.sectors[key].positive), 0);
-          const meetings = SECTORS.reduce((sum, { key }) => sum + numeric(item.metrics.sectors[key].meetings), 0);
-          const li = document.createElement("li");
-          li.className = "history-item";
-          const date = document.createElement("span");
-          date.className = "history-date";
-          date.textContent = new Date(`${item.date}T12:00:00`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
-          const summary = document.createElement("span");
-          summary.className = "history-summary";
-          summary.textContent = `${leads} leads · ${sent} delivered · ${positive} positive replies · ${meetings} meetings · ${item.metrics.proposals} proposals · ${item.metrics.wins} wins`;
-          li.append(date, summary);
-          if (item.note) {
-            const note = document.createElement("p");
-            note.className = "history-note";
-            note.textContent = item.note;
-            li.append(note);
-          }
-          list.append(li);
-        });
-      }
-
-      function render() {
-        const taskInputs = [...document.querySelectorAll("[data-plan-task], [data-delivery-task]")];
-        taskInputs.forEach((input) => {
-          const key = input.dataset.planTask || input.dataset.deliveryTask;
-          input.checked = Boolean(state.tasks[key]);
-        });
-
-        const planInputs = [...document.querySelectorAll("[data-plan-task]")];
-        const done = planInputs.filter((input) => state.tasks[input.dataset.planTask]).length;
-        const progress = planInputs.length ? done / planInputs.length * 100 : 0;
-        setText("planProgressLabel", `${done} / ${planInputs.length} complete`);
-        document.getElementById("planProgressFill").style.width = `${progress}%`;
-        const progressBar = document.getElementById("planProgress");
-        progressBar.setAttribute("aria-valuenow", String(Math.round(progress)));
-
-        let firstOpen = null;
-        planInputs.forEach((input) => {
-          if (!firstOpen && !state.tasks[input.dataset.planTask]) firstOpen = input;
-        });
-        const nextLabel = firstOpen ? firstOpen.closest("label").querySelector("span").textContent : "Review the results and plan the next 30-day test.";
-        setText("nextTask", nextLabel);
-        setText("nextStatus", firstOpen ? "In progress" : "Plan complete");
-
-        Object.entries(PLAN_GROUPS).forEach(([group, keys]) => {
-          const groupDone = keys.filter((key) => state.tasks[key]).length;
-          document.querySelector(`[data-phase-count="${group}"]`).textContent = `${groupDone} / ${keys.length}`;
-          document.querySelector(`[data-phase-bar="${group}"]`).style.width = `${groupDone / keys.length * 100}%`;
-        });
-
-        const total = totals();
-        const leadCount = SECTORS.reduce((sum, { key }) => sum + total.sectors[key].leads, 0);
-        const sent = SECTORS.reduce((sum, { key }) => sum + total.sectors[key].sent, 0);
-        const positive = SECTORS.reduce((sum, { key }) => sum + total.sectors[key].positive, 0);
-        const meetings = SECTORS.reduce((sum, { key }) => sum + total.sectors[key].meetings, 0);
-        setText("kpiLeads", String(leadCount));
-        setText("kpiSent", String(sent));
-        setText("kpiPositive", String(positive));
-        setText("kpiMeetings", String(meetings));
-        setText("kpiReplyRate", total.allReplies ? `${percent(total.allReplies, sent)} human reply rate` : "human replies logged in weekly review");
-        setText("kpiMeetingRate", sent ? `${percent(meetings, sent)} of delivered messages` : "rate appears after outreach");
-        setText("rateReplies", percent(total.allReplies, sent));
-        setText("ratePositive", percent(positive, sent));
-        setText("rateMeetings", percent(meetings, sent));
-        setText("rateWins", percent(total.wins, total.proposals));
-        setText("rateHourly", total.hours ? `${formatMoney(total.revenue / total.hours)} / hour` : "—");
-        setText("rateAcquisition", total.acquisitionHours && positive ? `${(total.acquisitionHours / positive).toFixed(1)} hours` : "—");
-        renderSectors(total);
-        renderHistory();
-      }
-
-      function populateInputs() {
-        document.querySelectorAll("[data-metric]").forEach((input) => {
-          const value = readPath(state.current, input.dataset.metric.split("."));
-          input.value = numeric(value);
-          input.addEventListener("input", () => {
-            const parsed = Number(input.value);
-            writePath(state.current, input.dataset.metric.split("."), Number.isFinite(parsed) && parsed >= 0 ? parsed : 0);
-            persist();
-            render();
-          });
-        });
-        const note = document.querySelector("[data-note]");
-        note.value = state.note;
-        note.addEventListener("input", () => {
-          state.note = note.value;
-          persist();
-        });
-      }
-
-      document.querySelectorAll("[data-plan-task], [data-delivery-task]").forEach((input) => {
-        input.addEventListener("change", () => {
-          const key = input.dataset.planTask || input.dataset.deliveryTask;
-          state.tasks[key] = input.checked;
-          persist();
-          render();
-        });
-      });
-
-      document.getElementById("reviewDate").value = localDateString(new Date());
-      document.getElementById("todayLabel").textContent = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric" }).format(new Date());
-      const cycleStart = new Date(2026, 11, 3);
-      const today = new Date();
-      today.setHours(0, 0, 0, 0);
-      const daysSinceStart = Math.floor((today - cycleStart) / 86400000);
-      const cycleDay = Math.max(1, Math.min(30, daysSinceStart + 1));
-      setText("cycleDay", `Day ${cycleDay} / 30`);
-
-      document.getElementById("saveReview").addEventListener("click", () => {
-        const date = document.getElementById("reviewDate").value;
-        if (!date) {
-          saveStatus.textContent = "Choose a week-ending date before saving.";
-          return;
-        }
-        const hasActivity = Object.values(state.current.sectors).some((sector) => METRIC_KEYS.some((key) => numeric(sector[key]) > 0))
-          || ["allReplies", "proposals", "wins", "revenue", "hours", "acquisitionHours"].some((key) => numeric(state.current[key]) > 0)
-          || state.note.trim().length > 0;
-        if (!hasActivity) {
-          saveStatus.textContent = "Add this week's results or a learning note before saving.";
-          return;
-        }
-        const existing = state.history.findIndex((item) => item.date === date);
-        if (existing >= 0 && !window.confirm("A review for this date already exists. Replace it with the current entries?")) return;
-        const snapshot = JSON.parse(JSON.stringify(state.current));
-        const entry = { date, metrics: snapshot, note: state.note.trim() };
-        if (existing >= 0) state.history[existing] = entry;
-        else state.history.push(entry);
-        state.current = emptyMetrics();
-        state.note = "";
-        document.querySelectorAll("[data-metric]").forEach((input) => { input.value = 0; });
-        document.querySelector("[data-note]").value = "";
-        persist();
-        render();
-        saveStatus.textContent = `Weekly review saved in this browser for ${new Date(`${date}T12:00:00`).toLocaleDateString("en-US", { month: "short", day: "numeric" })}. Start entering the next week's results.`;
-      });
-
-      document.getElementById("resetButton").addEventListener("click", () => {
-        if (!window.confirm("Clear this browser's dashboard checklist, metrics, and review history? The published Google Sheet will not change.")) return;
-        try {
-          localStorage.removeItem(STORAGE_KEY);
-          localStorage.removeItem(LEGACY_KEY);
-          window.location.reload();
-        } catch (error) {
-          showStorageError("The browser could not clear saved dashboard data. Your Google Sheet is unaffected.");
-        }
-      });
-
-      populateInputs();
-      render();
+      };
+      replaceTasks("[data-plan-task]", 2);
+      replaceTasks("[data-delivery-task]", 21);
     })();
   </script>
 </body>
