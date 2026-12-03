@@ -3,8 +3,8 @@
 ## Project shape
 
 - This is a static, no-build project. Keep the dashboard self-contained unless a requested feature genuinely needs another dependency.
-- The main interface is `Creova House — Quick Start Dashboard.html`; the living operating plan is `Creova House — Quick Start notes.md`.
-- The dashboard's Google Sheets link is a published, read-only view of the `Lead Tracker` tab. The workbook also has a `Private Lead Tracker` tab for the signed-in owner. Do not claim that the dashboard syncs with either tab.
+- The main interface is `index.html`; the living operating plan is `Creova House — Quick Start notes.md`.
+- The dashboard embeds a published, read-only view of `Lead Tracker` and links to the authenticated workbook editor for `Private Lead Tracker`. Editing requires Google account permission; the dashboard itself does not sync with either tab.
 
 ## Business and data constraints
 

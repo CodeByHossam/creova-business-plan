@@ -8,11 +8,13 @@ This guide explains how to run the 30-day client-acquisition test, keep the lead
 
 ## 1. Open the tools
 
-1. Open [Creova House — Quick Start Dashboard.html](./Creova%20House%20%E2%80%94%20Quick%20Start%20Dashboard.html) in a browser. No installation or server is needed.
+1. Open [index.html](./index.html) in a browser. No installation or server is needed.
 2. Read the [execution plan](./Creova%20House%20%E2%80%94%20Quick%20Start%20notes.md) once, then use the dashboard checklist to work through it.
-3. [Open the published lead sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vTSNAuMHyUe6tmupEtjA9FyCD-6U9SBW0WRnHD88wHowoQVxAxbLC-LVMCwHYQIEUHbLCX6HD87Fohc/pubhtml?gid=0&single=true) to view its structure. For editing, open the workbook while signed in to the Google account that owns it and select **Private Lead Tracker**.
+3. Use **Edit private tracker** in the dashboard to open the editable workbook and select **Private Lead Tracker**. [View the published sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vTSNAuMHyUe6tmupEtjA9FyCD-6U9SBW0WRnHD88wHowoQVxAxbLC-LVMCwHYQIEUHbLCX6HD87Fohc/pubhtml?gid=0&single=true) only to inspect the public tab.
 
-**Protect prospect information:** the published link is read-only and visible to anyone who has it. Do not enter names, emails, phone numbers, private notes, or other identifying details in the published `Lead Tracker` tab. Keep working prospect data in the private tab and limit workbook access to people who need it. The dashboard does not sync with Google Sheets.
+**Why two links?** The `pubhtml` link and embedded sheet are intentionally read-only. The edit button opens the original workbook in Google Sheets, where you must sign in to an account with edit permission. If Google shows “View only,” switch to the owner account or request editor access. The dashboard itself does not sync with Google Sheets.
+
+**Protect prospect information:** the published link is visible to anyone who has it. Do not enter names, emails, phone numbers, private notes, or other identifying details in the published `Lead Tracker` tab. Keep working prospect data in the private tab and limit workbook access to people who need it.
 
 ## 2. Run the 30-day test
 
@@ -106,6 +108,6 @@ If a result looks surprising, check that the tracker and weekly totals agree bef
 
 ## Project files
 
-- [Dashboard](./Creova%20House%20%E2%80%94%20Quick%20Start%20Dashboard.html) — daily checklist and weekly measurement.
+- [Dashboard](./index.html) — daily checklist and weekly measurement.
 - [Execution plan](./Creova%20House%20%E2%80%94%20Quick%20Start%20notes.md) — detailed work steps and project-delivery checklist.
 - [Arabic project playbook](./Creova_House_Client_Acquisition_and_Project_Playbook_AR-3.docx) — supporting reference.

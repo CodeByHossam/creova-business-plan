@@ -1,8 +1,8 @@
 # Creova House — Execution Plan (Living Record)
 Version 2.0 · Started: 2026-12-03 · Owner: Hossam
-Quick-start dashboard: `Creova House — Quick Start Dashboard.html`
+Quick-start dashboard: `index.html`
 
-> **How to use this file:** The dashboard is the daily control panel and stores checklists and weekly snapshots in this browser. Its Google Sheet link opens the published, read-only `Lead Tracker` tab. Keep names, contact details, scores, and private prospect notes in the `Private Lead Tracker` tab of the editable workbook. Review this plan each Friday and record material changes in the Decisions Log.
+> **How to use this file:** The dashboard is the daily control panel and stores checklists and weekly snapshots in this browser. Its embedded sheet is the published, read-only `Lead Tracker` tab; use **Edit private tracker** to open the workbook editor while signed into an account with permission. Keep names, contact details, scores, and private prospect notes in the `Private Lead Tracker` tab. Review this plan each Friday and record material changes in the Decisions Log.
 
 ---
 
